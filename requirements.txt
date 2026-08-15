@@ -1,0 +1,12 @@
+# uvicorn ai_server:app --host 0.0.0.0 --port 8000 --reload
+
+fastapi
+uvicorn[standard]
+python-multipart
+requests
+torch==2.1.2 --index-url https://download.pytorch.org/whl/cpu
+torchvision==0.16.2 --index-url https://download.pytorch.org/whl/cpu
+Pillow
+rembg[cpu]
+onnxruntime
+gradio
